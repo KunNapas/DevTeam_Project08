@@ -72,6 +72,7 @@ function h($value) {
 
 <style>
 
+/* ตั้งค่าพื้นฐาน */
 * {
     box-sizing: border-box;
 }
@@ -80,25 +81,11 @@ body {
     font-family: Tahoma, sans-serif;
     background: white;
     margin: 0;
-    padding: 20px;
+    padding: 0;
     color: #444;
 }
 
-.container {
-    width: 100%;
-    max-width: 1250px;
-    margin: auto;
-}
-
-.header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    border-bottom: 2px solid #d5eaf0;
-    padding-bottom: 15px;
-}
+/* ส่วนหัวเว็บไซต์ */
 header {
     background: linear-gradient(120deg, #ff8fba, #a78bfa);
     color: white;
@@ -109,46 +96,70 @@ header {
 header h2 {
     font-size: 23px;
     font-weight: 600;
+    margin: 0;
 }
 
 header p {
     font-size: 13px;
-    margin-top: 5px;
+    margin-top: 8px;
+    margin-bottom: 0;
 }
 
 /* เมนูนำทาง */
-nav {
-    background: white;
-    text-align: center;
-    padding: 14px;
+.navbar {
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 12px;
     box-shadow: 0 3px 12px rgba(230,150,190,0.12);
 }
 
-nav a {
+.navbar a {
     display: inline-block;
     text-decoration: none;
     color: #8b65b9;
     font-size: 14px;
     font-weight: 500;
-    margin: 0 12px;
-    padding: 7px 12px;
+    padding: 8px 14px;
     border-radius: 20px;
     transition: 0.3s;
 }
 
-nav a:hover,
-nav a.active {
+.navbar a:hover,
+.navbar a.active {
     background: #ffe1ed;
     color: #e879ad;
 }
 
+/* กล่องเนื้อหา */
+.container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
 
-h2 {
+/* ส่วนหัวรายการและค้นหา */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 2px solid #d5eaf0;
+    padding-bottom: 15px;
+}
+
+.header h2 {
     font-size: 20px;
     margin: 0;
     color: #34495e;
 }
 
+/* ช่องค้นหา */
 .search {
     display: flex;
     gap: 8px;
@@ -167,16 +178,22 @@ select, input {
     width: 200px;
 }
 
+/* ปุ่มต่าง ๆ */
 button {
     border: none;
     padding: 9px 15px;
     border-radius: 5px;
     cursor: pointer;
     color: white;
+    font-family: Tahoma;
 }
 
 .btn-search {
     background: #2980b9;
+}
+
+.btn-search:hover {
+    background: #216b9c;
 }
 
 .btn-add {
@@ -188,9 +205,17 @@ button {
     font-size: 13px;
 }
 
+.btn-add:hover {
+    background: #219150;
+}
+
 .btn-edit {
     background: #3498db;
     padding: 5px 10px;
+}
+
+.btn-edit:hover {
+    background: #2475ad;
 }
 
 .btn-delete {
@@ -198,6 +223,11 @@ button {
     padding: 5px 10px;
 }
 
+.btn-delete:hover {
+    background: #c0392b;
+}
+
+/* ตารางข้อมูล */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -222,6 +252,7 @@ tr:hover {
     background: #f8fcfd;
 }
 
+/* ป้ายระดับชั้น */
 .level {
     background: #e4f5fc;
     color: #1685b5;
@@ -229,23 +260,51 @@ tr:hover {
     border-radius: 12px;
 }
 
+/* วันที่สมัคร */
 .date {
     color: #888;
     font-size: 11px;
     white-space: nowrap;
 }
 
+/* กล่องตาราง */
 .table-box {
     overflow-x: auto;
 }
 
+/* รองรับหน้าจอมือถือ */
 @media(max-width: 700px) {
-    body {
-        padding: 10px;
+
+    .container {
+        padding: 0 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search {
+        width: 100%;
     }
 
     .search input {
-        width: 140px;
+        width: 100%;
+        flex: 1;
+    }
+
+    .navbar {
+        gap: 5px;
+        padding: 10px 5px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    header h2 {
+        font-size: 19px;
     }
 }
 
@@ -253,19 +312,35 @@ tr:hover {
 </head>
 
 <body>
-    <header>
+
+<!-- ส่วนหัวเว็บไซต์ -->
+<header>
     <h2>🌸 ระบบรับสมัครนักเรียนออนไลน์ 🌸</h2>
     <p>วิทยาลัยฮอร์กวอร์ต</p>
 </header>
 
 <!-- เมนูนำทาง -->
-<nav>
-    <a href="index.html">หน้าหลัก</a>
-    <a href="register.php">สมัครเรียน</a>
-    <a href="applicants.php">รายชื่อผู้สมัคร</a>
-    <a href="summary.php">สรุปผล</a>
+<nav class="navbar">
+
+    <a href="index.html">
+        หน้าหลัก
+    </a>
+
+    <a href="register.php">
+        สมัครเรียน
+    </a>
+
+    <a href="applicants.php" class="active">
+        รายชื่อผู้สมัคร
+    </a>
+
+    <a href="summary.php">
+        สรุปผล
+    </a>
+
 </nav>
 
+<!-- เนื้อหาหลัก -->
 <div class="container">
 
     <div class="header">
@@ -301,10 +376,12 @@ tr:hover {
 
             </select>
 
-            <input type="text"
+            <input
+                type="text"
                 name="keyword"
                 placeholder="พิมพ์คำค้นหา"
-                value="<?php echo h($keyword); ?>">
+                value="<?php echo h($keyword); ?>"
+            >
 
             <button class="btn-search" type="submit">
                 ค้นหา
@@ -312,7 +389,7 @@ tr:hover {
 
         </form>
 
-        <a href="add.php" class="btn-add">
+        <a href="register.php" class="btn-add">
             + เพิ่มผู้สมัครใหม่
         </a>
 
@@ -372,16 +449,26 @@ tr:hover {
                         <?php echo h($row['std_date']); ?>
                     </td>
 
-                    <td>
-                        <a href="delete.php?id=<?php echo (int)$row['id']; ?>"
-                        onclick="return confirm('ต้องการลบข้อมูลนี้หรือไม่?')">
-                            <button class="btn-delete">ลบ</button>
-                        </a>
-                    </td>
+
+<td>
+    <form action="delete.php" method="POST"
+          onsubmit="return confirm('ต้องการลบข้อมูลนี้หรือไม่?')">
+
+        <input type="hidden" name="id"
+               value="<?php echo (int)$row['id']; ?>">
+
+        <button type="submit" class="btn-delete">
+            ลบ
+        </button>
+
+    </form>
+</td>
 
                     <td>
                         <a href="edit.php?id=<?php echo (int)$row['id']; ?>">
-                            <button class="btn-edit">แก้ไข</button>
+                            <button class="btn-edit" type="button">
+                                แก้ไข
+                            </button>
                         </a>
                     </td>
 
