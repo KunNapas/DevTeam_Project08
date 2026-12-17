@@ -227,6 +227,7 @@ tr:hover {
         <a href="applicants.php">รายชื่อผู้สมัคร</a>
         <a href="summary.php">สรุปผล</a>
         </nav>
+        <br>
 
         <h2>รายชื่อผู้สมัครเรียนล่าสุด</h2>
 
