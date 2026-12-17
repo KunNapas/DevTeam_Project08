@@ -188,7 +188,7 @@ tr:hover {
 }
 
 .date {
-    color: #888;
+    color: #da5c5c;
     font-size: 11px;
     white-space: nowrap;
 }
