@@ -397,7 +397,7 @@ footer {
     <a href="index.html">หน้าหลัก</a>
     <a href="register.php" class="active">สมัครเรียน</a>
     <a href="applicants.php">รายชื่อผู้สมัคร</a>
-    <a href="dashboard.php">สรุปผล</a>
+    <a href="summary.php">สรุปผล</a>
 </nav>
 
 <!-- ฟอร์มสมัครเรียน -->
