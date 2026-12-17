@@ -68,6 +68,7 @@ function h($value) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+
 <title>รายชื่อผู้สมัครเรียนล่าสุด</title>
 
 <style>
@@ -204,6 +205,11 @@ tr:hover {
     .search input {
         width: 140px;
     }
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 13px;
+    }
 }
 
 </style>
@@ -214,6 +220,13 @@ tr:hover {
 <div class="container">
 
     <div class="header">
+
+        <nav>
+        <a href="index.html">หน้าหลัก</a>
+        <a href="register.php">สมัครเรียน</a>
+        <a href="applicants.php">รายชื่อผู้สมัคร</a>
+        <a href="summary.php">สรุปผล</a>
+        </nav>
 
         <h2>รายชื่อผู้สมัครเรียนล่าสุด</h2>
 
