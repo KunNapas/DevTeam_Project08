@@ -355,10 +355,7 @@ footer {
     <h2>🌸 ระบบรับสมัครนักเรียนออนไลน์ 🌸</h2>
     <p>วิทยาลัยฮอร์กวอร์ต</p>
 
-    <div class="status-badge">
-        <span class="status-dot"></span>
-        เปิดรับสมัครนักเรียน
-    </div>
+
 </header>
 
 <!-- เมนูนำทาง -->
@@ -588,4 +585,3 @@ citizenInput.addEventListener('input', function(e) {
 
 <?php
 $conn->close();
-?>
