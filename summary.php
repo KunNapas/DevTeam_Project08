@@ -7,7 +7,7 @@ if ($conn->connect_error) {
     die("เชื่อมต่อฐานข้อมูลไม่สำเร็จ");
 }
 
-// จำนวนผู้สมัครทั้งหมด
+
 $totalQuery = $conn->query("
     SELECT COUNT(*) AS total
     FROM student
