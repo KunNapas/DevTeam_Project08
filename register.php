@@ -109,37 +109,7 @@ header {
     padding: 25px 10px;
 }
 
-header h2 {
-    font-size: 23px;
-    font-weight: 600;
-}
 
-header p {
-    font-size: 13px;
-    margin-top: 5px;
-}
-
-/* สถานะเปิดรับสมัคร */
-
-.status-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(255,255,255,0.22);
-    color: white;
-    padding: 6px 16px;
-    border-radius: 30px;
-    font-size: 13px;
-    margin-top: 12px;
-    border: 1px solid rgba(255,255,255,0.4);
-}
-
-.status-dot {
-    width: 8px;
-    height: 8px;
-    background: #4ade80;
-    border-radius: 50%;
-    animation: pulse 1.5s infinite;
 }
 
 @keyframes pulse {

@@ -246,9 +246,9 @@ footer {
 <!-- เมนูนำทาง -->
 <nav>
     <a href="index.html">หน้าหลัก</a>
-    <a href="register.html">สมัครเรียน</a>
-    <a href="applicants.html">รายชื่อผู้สมัคร</a>
-    <a href="dashboard.php" class="active">สรุปผล</a>
+    <a href="register.php">สมัครเรียน</a>
+    <a href="applicants.php">รายชื่อผู้สมัคร</a>
+    <a href="summary.php" class="active">สรุปผล</a>
 </nav>
 
 <!-- ส่วนสรุปผล -->
