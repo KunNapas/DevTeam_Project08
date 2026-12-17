@@ -145,42 +145,48 @@ $default_date = date('Y-m-d\TH:i');
             opacity: 0.95;
         }
 
-        /* เมนูนำทาง (Navbar) */
-        .navbar {
-            background: rgba(255, 255, 255, 0.9);
-            backdrop-filter: blur(8px);
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            padding: 12px 16px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-            margin-bottom: 35px;
-            flex-wrap: wrap;
-        }
+        header {
+    background: linear-gradient(120deg, #ff8fba, #a78bfa);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
 
-        .navbar a {
-            text-decoration: none;
-            color: #475569;
-            font-weight: 500;
-            padding: 8px 20px;
-            border-radius: 999px;
-            transition: all 0.25s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-        }
+header h2 {
+    font-size: 23px;
+    font-weight: 600;
+}
 
-        .navbar a:hover {
-            background: #eef2ff;
-            color: #4f46e5;
-            transform: translateY(-1px);
-        }
+header p {
+    font-size: 13px;
+    margin-top: 5px;
+}
 
-        .navbar a.active {
-            background: linear-gradient(90deg, #0ea5e9, #6366f1);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
-        }
+/* เมนูนำทาง */
+nav {
+    background: white;
+    text-align: center;
+    padding: 14px;
+    box-shadow: 0 3px 12px rgba(230,150,190,0.12);
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #8b65b9;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 12px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #ffe1ed;
+    color: #e879ad;
+}
 
         /* กล่องฟอร์มสมัคร */
         .form-container {

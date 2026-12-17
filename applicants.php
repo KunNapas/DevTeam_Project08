@@ -99,6 +99,49 @@ body {
     border-bottom: 2px solid #d5eaf0;
     padding-bottom: 15px;
 }
+header {
+    background: linear-gradient(120deg, #ff8fba, #a78bfa);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h2 {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+header p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* เมนูนำทาง */
+nav {
+    background: white;
+    text-align: center;
+    padding: 14px;
+    box-shadow: 0 3px 12px rgba(230,150,190,0.12);
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #8b65b9;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 12px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #ffe1ed;
+    color: #e879ad;
+}
+
 
 h2 {
     font-size: 20px;
@@ -210,6 +253,18 @@ tr:hover {
 </head>
 
 <body>
+    <header>
+    <h2>🌸 ระบบรับสมัครนักเรียนออนไลน์ 🌸</h2>
+    <p>วิทยาลัยฮอร์กวอร์ต</p>
+</header>
+
+<!-- เมนูนำทาง -->
+<nav>
+    <a href="index.html">หน้าหลัก</a>
+    <a href="register.php">สมัครเรียน</a>
+    <a href="applicants.php">รายชื่อผู้สมัคร</a>
+    <a href="summary.php">สรุปผล</a>
+</nav>
 
 <div class="container">
 
